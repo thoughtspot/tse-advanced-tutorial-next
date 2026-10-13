@@ -17,18 +17,20 @@ export function TopNavBar(props: NavBarProps) {
       <Navbar.Toggle />
       <Navbar.Collapse>
         <Navbar.Link
+          as={Link}
           className="text-white hover:orange hover:font-bold"
           href="/host-event"
         >
           Events
         </Navbar.Link>
         <Navbar.Link
+          as={Link}
           className="text-white hover:font-bold"
           href="/custom-action"
         >
           Custom Actions
         </Navbar.Link>
-        <Navbar.Link className="text-white hover:font-bold" href="/liveboards">
+        <Navbar.Link as={Link} className="text-white hover:font-bold" href="/liveboards">
           Liveboards
         </Navbar.Link>
         {/*
