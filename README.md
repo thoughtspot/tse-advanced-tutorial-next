@@ -43,6 +43,18 @@ a message like the following once the installation is complete:
 
 ![NPM install](docs/npm-install.png)
 
+## Configure the token service
+
+The application gets its authentication tokens from a token service. The service URL and API key are read from a
+`.env.local` file, which is not committed to git.
+
+1. Copy the example file: `cp .env.example .env.local`
+2. Open `.env.local` and set `TS_TEST_API_KEY` to the API key provided during training. `SERVICE_URL` is already set
+   to the training token service.
+
+The API key is only used on the Next.js server and is never sent to the browser. If the server is already running,
+restart it after changing `.env.local`.
+
 ## Starting the application
 
 Finally, run `npm run dev`. You should see a message saying the server has started.
